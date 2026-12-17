@@ -1,3 +1,5 @@
+<p align="center"><img src="headshot.jpg" alt="Nishath Ruksana" width="160" style="border-radius:50%"></p>
+
 <h1 align="center">Hi, I'm Nishath Ruksana 👋</h1>
 <h3 align="center">Web GIS Developer · Geomatics Engineer (MEng, University of Calgary) · Calgary, AB</h3>
 
